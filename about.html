@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Về Golden Trip | Du lịch tinh tuyển</title>
+  <meta name="description" content="Khám phá câu chuyện và triết lý du lịch của Golden Trip.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+   <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="img/logo.jpg" alt="" width="40" height="40" class="rounded-circle">
+        <span class="brand-name">Golden Trip</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">Giới thiệu</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#tour-search">Tìm tour</a></li>
+          <li class="nav-item"><a class="nav-link" href="tour-detail.html">Tour</a></li>
+          <li class="nav-item"><a class="nav-link" href="tour-detail.html?favorites=1"><i class="bi bi-heart" aria-hidden="true"></i> Yêu thích <span id="favorite-count" class="favorite-count">0</span></a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Liên hệ</a></li>
+        </ul>
+        <div class="d-flex ms-3">
+          <button id="theme-toggle" class="btn btn-outline-secondary btn-sm" aria-label="Bật chế độ tối" aria-pressed="false">
+            <i class="bi bi-moon-stars" aria-hidden="true"></i> <span class="theme-label">Chế độ tối</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+
+  <main class="about-page">
+    <section class="about-explorer">
+      <div class="explorer-stage">
+        <div class="explorer-copy" data-aos="fade-right">
+          <p class="about-kicker">Một nơi để bắt đầu / 2026</p>
+          <h1>Đi để <button class="word-switch is-active" data-place="nhớ" data-copy="Ghi lại những khoảnh khắc không cần hoàn hảo.">nhớ</button><br><button class="word-switch" data-place="cảm" data-copy="Cảm bằng không khí, âm thanh, hương vị và nhịp sống địa phương.">cảm</button> nơi mình đến.</h1>
+          <p class="explorer-description">Ghi lại những khoảnh khắc không cần hoàn hảo.</p>
+          <a href="tour-detail.html" class="about-primary-link">Bắt đầu khám phá <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+        <div class="explorer-visual" data-aos="zoom-in">
+          <div class="place-polaroid is-front" data-tilt>
+            <img src="img/dalat.jpg" alt="Đà Lạt">
+            <span>Đà Lạt / rừng thông</span>
+          </div>
+          <div class="place-polaroid is-back" data-tilt>
+            <img src="img/nhatrang.jpg" alt="Nha Trang">
+            <span>Nha Trang / biển xanh</span>
+          </div>
+          <button class="visual-next" type="button" aria-label="Xem hình tiếp theo"><i class="bi bi-arrow-right"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-marquee" aria-label="Các giá trị của Golden Trip">
+      <div class="marquee-track">
+        <span>CHẠM ĐỊA PHƯƠNG</span><i>✦</i><span>ĐI ĐÚNG NHỊP</span><i>✦</i><span>MINH BẠCH</span><i>✦</i>
+        <span>CHẠM ĐỊA PHƯƠNG</span><i>✦</i><span>ĐI ĐÚNG NHỊP</span><i>✦</i><span>MINH BẠCH</span><i>✦</i>
+      </div>
+    </section>
+
+    <section class="about-story">
+      <div class="story-notes">
+        <p class="about-label">Cách chúng tôi làm tour</p>
+        <div class="story-tabs" role="tablist" aria-label="Nguyên tắc tour">
+          <button type="button" class="story-tab is-active" role="tab" aria-selected="true" data-story="Chọn điểm dừng có nhịp sống riêng, không đặt khách vào lịch trình chạy đua." data-image="img/dalat.jpg"><span>01</span> Đi đúng nhịp</button>
+          <button type="button" class="story-tab" role="tab" aria-selected="false" data-story="Chúng tôi ưu tiên quán ăn, nghệ nhân, người bản địa và những hoạt động có câu chuyện." data-image="img/hagiang.jpg"><span>02</span> Gắn với địa phương</button>
+          <button type="button" class="story-tab" role="tab" aria-selected="false" data-story="Mọi dịch vụ, thay đổi và chi phí đều được giải thích rõ trước và trong hành trình." data-image="img/phuquoc.jpg"><span>03</span> Rõ ràng từ đầu</button>
+        </div>
+      </div>
+      <div class="story-preview" data-aos="fade-left">
+        <img src="img/dalat.jpg" alt="Hành trình du lịch">
+        <p>Chọn điểm dừng có nhịp sống riêng, không đặt khách vào lịch trình chạy đua.</p>
+      </div>
+    </section>
+
+    <section class="about-metrics">
+      <p class="metrics-title">Một vài dấu mốc</p>
+      <div class="metrics-grid">
+        <div class="metric-card"><strong>10+</strong><span>Năm phát triển</span></div>
+        <div class="metric-card"><strong>150+</strong><span>Hành trình đã tổ chức</span></div>
+        <div class="metric-card"><strong>4.800+</strong><span>Lượt khách đồng hành</span></div>
+        <div class="metric-card"><strong>24/7</strong><span>Giờ hỗ trợ khi cần</span></div>
+      </div>
+    </section>
+
+    <section class="about-team">
+      <div class="about-section-head">
+        <p>Đội ngũ hậu trường</p>
+        <h2>Người ta nhớ<br><em>cách họ được dẫn đi.</em></h2>
+      </div>
+      <div class="team-deck" role="list">
+        <article class="team-card" role="listitem"><span>YT</span><h3>Yến Thư</h3><p>Miền Trung</p><button type="button" aria-label="Thông tin Yến Thư">+</button></article>
+        <article class="team-card" role="listitem"><span>HA</span><h3>Hà Anh</h3><p>Ven biển</p><button type="button" aria-label="Thông tin Hà Anh">+</button></article>
+        <article class="team-card" role="listitem"><span>NC</span><h3>Ngọc Châu</h3><p>Địa phương</p><button type="button" aria-label="Thông tin Ngọc Châu">+</button></article>
+        <article class="team-card" role="listitem"><span>DH</span><h3>Diễm Hằng</h3><p>Điều phối</p><button type="button" aria-label="Thông tin Diễm Hằng">+</button></article>
+        <article class="team-card" role="listitem"><span>TT</span><h3>Thanh Thảo</h3><p>Tây Bắc</p><button type="button" aria-label="Thông tin Thanh Thảo">+</button></article>
+      </div>
+    </section>
+
+    <section class="about-voices">
+      <div class="voice-slider" data-aos="fade-up">
+        <p class="voice-kicker">Khách hàng nói về hành trình</p>
+        <div class="voice-main">
+          <blockquote id="voice-quote">“Mọi thứ gọn gàng, đúng nhịp và vẫn để lại đủ khoảng trống để tôi tự khám phá.”</blockquote>
+          <div class="voice-author" id="voice-author">
+            <strong>Minh Anh</strong>
+            <span>Hà Nội</span>
+          </div>
+        </div>
+        <div class="voice-controls">
+          <button type="button" class="voice-prev" aria-label="Đánh giá trước"><i class="bi bi-arrow-left"></i></button>
+          <span class="voice-count"><b id="voice-current">01</b> / 03</span>
+          <button type="button" class="voice-next" aria-label="Đánh giá tiếp"><i class="bi bi-arrow-right"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-close">
+      <p>Hành trình tiếp theo của bạn</p>
+      <a href="contact.html">Có câu chuyện nào muốn kể? <i class="bi bi-arrow-up-right"></i></a>
+    </section>
+  </main>
+
+
+ <footer class="bg-dark text-white py-4 mt-5">
+    <div class="container text-center">
+      <p class="mb-1"> Golden Trip <i class="bi bi-stars"></i></p>
+      <p class="small mb-0">Email: hello.goldentrip@gmail.com • Phone: 0904 678 215</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/favorites.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    AOS.init();
+    const wordButtons = document.querySelectorAll('.word-switch');
+    const explorerDescription = document.querySelector('.explorer-description');
+    wordButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        wordButtons.forEach(item => item.classList.remove('is-active'));
+        button.classList.add('is-active');
+        explorerDescription.animate([
+          { opacity: 0, transform: 'translateY(8px)' },
+          { opacity: 1, transform: 'translateY(0)' }
+        ], { duration: 260, easing: 'ease-out' });
+        explorerDescription.textContent = button.dataset.copy;
+      });
+    });
+
+    const visual = document.querySelector('.explorer-visual');
+    const polaroids = document.querySelectorAll('.place-polaroid');
+    const visualNext = document.querySelector('.visual-next');
+    if (visual && polaroids.length && visualNext) {
+      visualNext.addEventListener('click', () => {
+        polaroids.forEach(card => card.classList.toggle('is-front'));
+        polaroids.forEach(card => card.classList.toggle('is-back'));
+      });
+    }
+
+    document.querySelectorAll('.story-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.story-tab').forEach(item => {
+          item.classList.remove('is-active');
+          item.setAttribute('aria-selected', 'false');
+        });
+        tab.classList.add('is-active');
+        tab.setAttribute('aria-selected', 'true');
+        const preview = document.querySelector('.story-preview');
+        preview.querySelector('img').src = tab.dataset.image;
+        preview.querySelector('p').textContent = tab.dataset.story;
+        preview.animate([
+          { opacity: .35, transform: 'translateX(12px) rotate(1deg)' },
+          { opacity: 1, transform: 'translateX(0) rotate(0)' }
+        ], { duration: 420, easing: 'ease-out' });
+      });
+    });
+
+    const voices = [
+      { text: 'Mọi thứ gọn gàng, đúng nhịp và vẫn để lại đủ khoảng trống để tôi tự khám phá.', name: 'Minh Anh', location: 'Hà Nội' },
+      { text: 'Đội ngũ chủ động cập nhật mọi thay đổi, nên cả đoàn đi mà không phải lo nhiều.', name: 'Quốc Dũng', location: 'TP.HCM' },
+      { text: 'Tư vấn đúng nhu cầu, không ép lựa chọn và hỗ trợ tận tình suốt hành trình.', name: 'Khánh Linh', location: 'Đà Nẵng' }
+    ];
+    let voiceIndex = 0;
+    const quote = document.getElementById('voice-quote');
+    const author = document.getElementById('voice-author');
+    const voiceCurrent = document.getElementById('voice-current');
+
+    const showVoice = index => {
+      voiceIndex = (index + voices.length) % voices.length;
+      const voice = voices[voiceIndex];
+      quote.animate([
+        { opacity: 0, transform: 'translateY(10px)' },
+        { opacity: 1, transform: 'translateY(0)' }
+      ], { duration: 280, easing: 'ease-out' });
+      quote.textContent = `“${voice.text}”`;
+      author.innerHTML = `<strong>${voice.name}</strong><span>${voice.location}</span>`;
+      voiceCurrent.textContent = String(voiceIndex + 1).padStart(2, '0');
+    };
+
+    document.querySelector('.voice-prev').addEventListener('click', () => showVoice(voiceIndex - 1));
+    document.querySelector('.voice-next').addEventListener('click', () => showVoice(voiceIndex + 1));
+
+    document.querySelectorAll('.team-card button').forEach(button => {
+      button.addEventListener('click', () => {
+        const card = button.closest('.team-card');
+        card.classList.toggle('is-open');
+        button.textContent = card.classList.contains('is-open') ? '×' : '+';
+      });
+    });
+  </script>
+</body>
+</html>
